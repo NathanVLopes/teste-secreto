@@ -1,5 +1,5 @@
 let listaDeNumerosSorteados = [];
-let numeroLimite = 10;
+let numeroLimite = 100;
 let numeroSecreto = gerarNumeroAleatorio();
 let tentativas = 1;
 
@@ -18,7 +18,7 @@ function exibirTextoNaTela(tag, texto) {
 }
 function exibirMensagensIniciais() {
     exibirTextoNaTela('H1','jogo da pornografia');
-    exibirTextoNaTela('p','quantas vezes você transou hoje entre 1 a 10?');
+    exibirTextoNaTela('p','quantas vezes você transou hoje entre 1 a 100?');
 }
 exibirMensagensIniciais();
 
